@@ -1,3 +1,9 @@
+stx-metrics-server-helm (1.5-2) unstable; urgency=medium
+
+  * New upstream release 1.5-2
+
+ -- Gabriel Diniz Cremel <Gabriel.DinizCremel@windriver.com>  Mon, 30 Nov 2026 13:24:39 +0000
+
 stx-metrics-server-helm (1.5-1) unstable; urgency=medium
 
   * New upstream release 1.5-1
