@@ -1,16 +1,16 @@
 ---
 debname: metrics-server-helm
-debver: 3.13-0
+debver: 3.14-0
 src_path: metrics-server-helm
 dl_path:
-  name: metrics-server-3.13.0.tgz
-  url: https://github.com/kubernetes-sigs/metrics-server/releases/download/metrics-server-helm-chart-3.13.0/metrics-server-3.13.0.tgz
-  sha256sum: fb929902e3b7565663cdd1734f31d63735c932be1541a7228b5aeef6d2348a1f
+  name: metrics-server-3.14.0.tgz
+  url: https://github.com/kubernetes-sigs/metrics-server/releases/download/metrics-server-helm-chart-3.14.0/metrics-server-3.14.0.tgz
+  sha256sum: c2ca1185c01e6e7f53dd1b7d131f0c9b3fa50e003ed068b784563a1b5a3422a1
 src_files:
   - metrics-server-helm/files/Makefile
 revision:
   dist: $STX_DIST
   stx_patch: 1
   GITREVCOUNT:
-    BASE_SRCREV: 516be26f5d36ffce493ee85dac0c948f44c08a4e
+    BASE_SRCREV: 825dcbb9d78b54bb763cf8ca7d673ba5c4d2e4fd
     SRC_DIR: ${MY_REPO}/stx/metrics-server-armada-app/helm-charts/upstream/metrics-server-helm
